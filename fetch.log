@@ -1,0 +1,23 @@
+✅ [2/26/2026, 11:20:02 PM] 데이터 수집 완료: { temperature: '25', humidity: '60', status: 'normal' }
+✅ [2/26/2026, 11:22:00 PM] 데이터 수집 완료: { temperature: '25', humidity: '60', status: 'normal' }
+✅ [2/26/2026, 11:24:01 PM] 데이터 수집 완료: { temperature: '30', humidity: '70', status: 'normal' }
+✅ [2/26/2026, 11:26:00 PM] 데이터 수집 완료: { temperature: '30', humidity: '70', status: 'normal' }
+✅ [2/26/2026, 11:28:01 PM] 데이터 수집 완료: { temperature: '30', humidity: '70', status: 'normal' }
+✅ [2/26/2026, 11:30:00 PM] 데이터 수집 완료: { temperature: '30', humidity: '70', status: 'normal' }
+❌ [2/26/2026, 11:32:00 PM] 데이터 가져오기 실패: existing.concat is not a function
+❌ [2/26/2026, 11:34:01 PM] 데이터 가져오기 실패: existing.concat is not a function
+❌ [2/26/2026, 11:36:00 PM] 데이터 가져오기 실패: existing.concat is not a function
+❌ [2/26/2026, 11:38:01 PM] 데이터 가져오기 실패: existing.find is not a function
+❌ [2/26/2026, 11:40:00 PM] 데이터 가져오기 실패: existing.find is not a function
+⚠ latestData.json 내용이 배열이 아님. 새로 배열 생성
+✅ [2/26/2026, 11:42:00 PM] 데이터 수집 완료, 누적 개수: 2
+✅ [2/26/2026, 11:44:00 PM] 데이터 수집 완료, 누적 개수: 3
+✅ [2/26/2026, 11:46:00 PM] 데이터 수집 완료, 누적 개수: 3
+✅ [2/26/2026, 11:48:01 PM] 데이터 수집 완료, 누적 개수: 3
+✅ [2/26/2026, 11:50:00 PM] 데이터 수집 완료, 누적 개수: 7
+✅ [2/26/2026, 11:52:00 PM] 데이터 수집 완료, 누적 개수: 11
+✅ [2/26/2026, 11:54:01 PM] 데이터 수집 완료, 누적 개수: 5
+✅ [2/26/2026, 11:56:00 PM] 데이터 수집 완료, 누적 개수: 5
+✅ [2/26/2026, 11:58:01 PM] 데이터 수집 완료, 누적 개수: 5
+✅ [2/27/2026, 12:00:00 AM] 데이터 수집 완료, 누적 개수: 5
+❌ [2/27/2026, 12:02:01 AM] 데이터 가져오기 실패: 

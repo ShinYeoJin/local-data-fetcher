@@ -1,0 +1,15 @@
+temperature:25
+humidity:60
+status:normal
+temperature:30
+humidity:70
+status:normal
+temperature:40
+humidity:80
+status:normal
+temperature:50
+humidity:90
+status:normal
+temperature:60
+humidity:100
+status:normal

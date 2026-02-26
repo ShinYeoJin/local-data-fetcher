@@ -1,0 +1,32 @@
+[
+  {
+    "temperature": "25",
+    "humidity": "60",
+    "status": "normal",
+    "_time": "2026-02-26T14:55:07.316Z"
+  },
+  {
+    "temperature": "30",
+    "humidity": "70",
+    "status": "normal",
+    "_time": "2026-02-26T14:55:07.317Z"
+  },
+  {
+    "temperature": "40",
+    "humidity": "80",
+    "status": "normal",
+    "_time": "2026-02-26T14:55:07.317Z"
+  },
+  {
+    "temperature": "50",
+    "humidity": "90",
+    "status": "normal",
+    "_time": "2026-02-26T14:55:07.317Z"
+  },
+  {
+    "temperature": "60",
+    "humidity": "100",
+    "status": "normal",
+    "_time": "2026-02-26T14:55:07.317Z"
+  }
+]
